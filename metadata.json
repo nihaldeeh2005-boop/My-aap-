@@ -1,0 +1,6 @@
+{
+  "name": "CREATOR HUB AI",
+  "description": "Mobile-first bilingual Hindi & English AI creative assistant founded by Nihal for AI chat, photo analysis, creator writing tools, and project management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
